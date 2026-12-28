@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Task Butler verbinden",
+        "description": "Gib das API-Token ein, das du in der Task-Butler-App unter Einstellungen -> Home Assistant erstellt hast.",
+        "data": {
+          "api_token": "API-Token",
+          "api_base_url": "API-Basis-URL (optional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Task Butler neu anmelden",
+        "description": "Dein API-Token ist nicht mehr gültig. Bitte gib das neue Token aus der Task-Butler-App ein.",
+        "data": {
+          "api_token": "Neues API-Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiges oder widerrufenes API-Token.",
+      "cannot_connect": "Der Task-Butler-Cloud-Endpunkt ist nicht erreichbar."
+    },
+    "abort": {
+      "already_configured": "Dieses Task-Butler-Token ist bereits eingerichtet.",
+      "reauth_successful": "Neu-Anmeldung erfolgreich."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Task Butler Optionen",
+        "description": "Stelle ein, wie häufig Home Assistant deine Task-Butler-Listen aktualisiert.",
+        "data": {
+          "update_interval": "Aktualisierungsintervall"
+        }
+      }
+    }
+  }
+}

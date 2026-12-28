@@ -1,0 +1,12 @@
+clear_completed:
+  name: Erledigte Einträge aufräumen
+  description: Löscht alle abgehakten Aufgaben/Artikel in der gewählten Task-Butler-Liste (oder in allen Listen, falls keine angegeben ist).
+  fields:
+    entity_id:
+      name: To-Do-Liste
+      description: Optionale Task-Butler To-Do-Entität. Leer lassen, um alle Listen aufzuräumen.
+      required: false
+      selector:
+        entity:
+          integration: taskbutler
+          domain: todo

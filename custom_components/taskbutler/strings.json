@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Task Butler",
+        "description": "Enter the API token generated in the Task Butler Android app under Settings -> Home Assistant.",
+        "data": {
+          "api_token": "API Token",
+          "api_base_url": "API Base URL (optional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Task Butler",
+        "description": "Your API token is no longer valid. Please enter the new token from the Task Butler app.",
+        "data": {
+          "api_token": "New API Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid or revoked API token.",
+      "cannot_connect": "Unable to reach the Task Butler cloud endpoint."
+    },
+    "abort": {
+      "already_configured": "This Task Butler token is already configured.",
+      "reauth_successful": "Task Butler re-authentication succeeded."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Task Butler Options",
+        "description": "Configure how often Home Assistant polls your Task Butler lists.",
+        "data": {
+          "update_interval": "Refresh interval"
+        }
+      }
+    }
+  }
+}
